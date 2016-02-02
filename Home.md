@@ -1,0 +1,1 @@
+[Single page template](https://github.com/kirillweb/rails-spa-template)
